@@ -2,7 +2,7 @@
 
 Arrow Puzzle Game is a minimalist and procedural web puzzle game where logic and precision are everything. It allows players to clear the board by shooting arrows, handling collisions, and progressing through increasingly challenging levels with a hybrid cloud save system.
 
-**Try the application live:** [https://iagoesteevezz.github.io/arrow-puzzle-game](https://iagoesteevezz.github.io/arrow-puzzle-game)
+**Try the application live:** [https://arrow-puzzle-game.iagoestevez.com](https://arrow-puzzle-game.iagoestevez.com)
 
 ---
 
